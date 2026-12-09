@@ -1,2 +1,2 @@
 #! /usr/bin/env bash
-git diff $(git merge-base HEAD @{u}) "${@}"
+git diff $(git merge-base ${1:-$(git branch --show-current)} @{u}) "${@}"
